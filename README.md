@@ -76,6 +76,14 @@
 • Integrated <b>Redis caching</b> and <b>Cloudinary</b> media management<br>
 • Automated admin onboarding with referral codes and email notifications using <b>Nodemailer & Brevo</b>
 </td>
+  <td>
+<b>Villiage Wala Farm Products Pvt. Ltd</b>
+</td>
+<td>
+• Engineered <b>15+ REST APIs</b> using <b>Node.js, Express.js and Sequelize ORM<br>
+• Integrated <b>Redis caching</b> and <b>Cloudinary</b> media management<br>
+• Spearheaded integration of Razorpay payment gateway with webhooks validations
+</td>
 </tr>
 
 </table>
